@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  height: 100vh;
+
+}
+.top {
+  height: 50%;
+  background-color: rgb(241, 81, 174);
+  
+}
+
+.bottom {
+  height: 50%;
+  background-color: rgb(202, 125, 236);
+ 
+}
+
+.page-title {   
+  position: absolute;
+  top: 50%;
+ right: 200px;            
+  transform: translateY(-50%);
+  text-align: center;
+  font-weight: bold;
+  font-size: 36px;
+  z-index: 10;
+  color: black; 
+  line-height: 0.4;
+  font-family:serif;
+}
+
+  .last-line {
+  color: white;
+}
+.note {
+  position: fixed;      
+  left: 200px;           
+  top: 50%;            
+  transform: translateY(-50%);
+  background-color: white;
+  color: black;
+
+  width: 300px;
+  height: 400px;
+
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;   
+
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  border: 1px solid #ccc;
+  font-size: 14px;
+  z-index: 1000;
+}
+.note-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.note-row input {
+  flex: 1;
+}
+
+
+.tasks-info {
+  margin: 10px 0;
+  font-size: 15px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.three{
+  color: rgb(202, 125, 236);
+  font-weight: bold;
+}
+
+
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f5fbff;
+  padding: 8px;
+  border-radius: 6px;
+  width: 100%;
+  margin-bottom: 8px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.task span {
+  flex: 1;
+}
+
+.task.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task button {
+  padding: 5px 6px;
+  font-size: 17px;
+}
+
+.task .edit {
+  background: rgb(241, 81, 174);
+}
+
+.task .delete {
+ background:  rgb(202, 125, 236);
+}
+
